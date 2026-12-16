@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://android.com">
+<appwidget-provider xmlns:android="http://android.com"
     android:minWidth="130dp"
     android:minHeight="180dp"
     android:targetCellWidth="2"
