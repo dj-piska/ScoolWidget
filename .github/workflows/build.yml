@@ -9,6 +9,9 @@ jobs:
         with:
           distribution: 'temurin'
           java-version: '17'
+      - name: Fix XML namespaces
+        run: |
+          find app/src -name "*.xml" -exec sed -i 's|http://android.com"|http://android.com"|g' {} +
       - name: Generate Gradle Wrapper & Build
         run: |
           gradle wrapper --gradle-version 8.7
